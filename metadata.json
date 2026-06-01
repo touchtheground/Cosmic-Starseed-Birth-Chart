@@ -1,0 +1,6 @@
+{
+  "name": "Cosmic Starseed Birth Chart",
+  "description": "Generate multi-modality birth charts cross-referencing Traditional, Draconic, and Transits with Starseed Lineage readings and interactive transit visualization.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
